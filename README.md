@@ -2,7 +2,10 @@
 
 A minimalistic notebook app built purely in Rust.
 
-**Status: Heavy Development** — APIs, architecture, and workflows are evolving quickly. Contributions, feedback, and experimental use are all welcome.
+> [!NOTE]
+> **Status: Sunset.** OpenNote is no longer under active development. Read why, and what I learned building it, in [Sunsetting OpenNote](docs/SUNSET.md).
+>
+> But if there are strongly requested features, I may still come back and implement them. PRs are still welcome.
 
 <div align="center">
   <img src="assets/demo.png" alt="App Screenshot" width="500"/>
