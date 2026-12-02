@@ -3,7 +3,7 @@
 A minimalistic notebook app built purely in Rust.
 
 > [!NOTE]
-> **Status: Sunset.** OpenNote is no longer under active development. Read why, and what I learned building it, in [Sunsetting OpenNote](docs/SUNSET.md).
+> **Status: Sunset.** OpenNote is no longer under active development. Read why, and what I learned building it, in [Sunsetting OpenNote: A Year of Building a Note App I Didn't Need](https://techlab.fun/articles/posts/sunset-opennote.html).
 >
 > But if there are strongly requested features, I may still come back and implement them. PRs are still welcome.
 
